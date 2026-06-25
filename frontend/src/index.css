@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+	--app-bg: #f4f7fb;
+	--app-surface: #ffffff;
+	--app-surface-soft: #edf2fa;
+	--app-text: #0f172a;
+	--app-muted: #475569;
+	--app-border: #d7e0ec;
+	--app-primary: #4f46e5;
+	--app-primary-strong: #4338ca;
+}
+
+:root[data-theme="dark"] {
+	--app-bg: #0f172a;
+	--app-surface: #111827;
+	--app-surface-soft: #1f2937;
+	--app-text: #e2e8f0;
+	--app-muted: #94a3b8;
+	--app-border: #334155;
+	--app-primary: #6366f1;
+	--app-primary-strong: #4f46e5;
+}
+
+html,
+body,
+#root {
+	height: 100%;
+}
+
+body {
+	background: var(--app-bg);
+	color: var(--app-text);
+	transition: background-color 0.25s ease, color 0.25s ease;
+}
+
